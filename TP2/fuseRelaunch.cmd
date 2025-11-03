@@ -1,0 +1,1 @@
+-intstyle "ise" -incremental -lib "secureip" -o "/home/ise/Systeme_Embarque/TP02/TP1/test_add16b_isim_beh.exe" -prj "/home/ise/Systeme_Embarque/TP02/TP1/test_add16b_beh.prj" "work.test_add16b" 

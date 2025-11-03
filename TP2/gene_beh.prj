@@ -1,0 +1,3 @@
+vhdl work "CONV_PKG.VHD"
+vhdl work "GENE.VHD"
+vhdl work "HORLOGE.VHD"

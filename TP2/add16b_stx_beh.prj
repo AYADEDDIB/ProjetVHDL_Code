@@ -1,0 +1,5 @@
+vhdl isim_temp "addb.vhd"
+vhdl isim_temp "add4b.vhd"
+vhdl isim_temp "HORLOGE.VHD"
+vhdl isim_temp "add16b.vhd"
+vhdl isim_temp "GENE.VHD"

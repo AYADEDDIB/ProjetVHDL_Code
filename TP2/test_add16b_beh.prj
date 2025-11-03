@@ -1,0 +1,5 @@
+vhdl work "addb.vhd"
+vhdl work "add4b.vhd"
+vhdl work "HORLOGE.VHD"
+vhdl work "add16b.vhd"
+vhdl work "test_add16b.vhd"

@@ -1,0 +1,4 @@
+vhdl isim_temp "addb.vhd"
+vhdl isim_temp "add4b.vhd"
+vhdl isim_temp "add16b.vhd"
+vhdl isim_temp "test_add16b.vhd"

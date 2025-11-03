@@ -1,0 +1,10 @@
+Command line:
+   test_add16b_isim_beh.exe
+     -simmode  gui
+     -simrunnum  0
+     -socket  60257
+
+Sat Nov  1 16:29:53 2025
+
+
+ Elaboration Time: 0.08 sec
