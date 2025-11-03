@@ -1,0 +1,28 @@
+Command line:
+   test_compteur_isim_beh.exe
+     -simmode  gui
+     -simrunnum  0
+     -socket  40918
+
+Thu Oct 30 18:59:54 2025
+
+
+ Elaboration Time: 0.04 sec
+
+ Current Memory Usage: 198.717 Meg
+
+ Total Signals          : 22
+ Total Nets             : 54
+ Total Signal Drivers   : 10
+ Total Blocks           : 4
+ Total Primitive Blocks : 3
+ Total Processes        : 4
+ Total Traceable Variables  : 13
+ Total Scalar Nets and Variables : 537
+
+ Total Simulation Time: 0.09 sec
+
+ Current Memory Usage: 276.316 Meg
+
+Thu Oct 30 20:59:38 2025
+

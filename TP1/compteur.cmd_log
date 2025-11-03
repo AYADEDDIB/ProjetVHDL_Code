@@ -1,0 +1,1 @@
+xst -intstyle ise -ifn "/home/ise/TP_ELHLAISSI_EDDIB/TP1/compteur.xst" -ofn "/home/ise/TP_ELHLAISSI_EDDIB/TP1/compteur.syr" 

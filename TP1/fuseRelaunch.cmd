@@ -1,0 +1,1 @@
+-intstyle "ise" -incremental -lib "secureip" -o "/home/ise/TP_ELHLAISSI_EDDIB/TP1/test_compteur_isim_beh.exe" -prj "/home/ise/TP_ELHLAISSI_EDDIB/TP1/test_compteur_beh.prj" "test_compteur" 
